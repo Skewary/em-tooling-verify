@@ -9,6 +9,7 @@ smoke tests suitable for local runs or CI pipelines.
 ```bash
 python -m pip install -r requirements.txt
 # optional extras
+sudo apt install gnuradio   # gnuradio 需通过系统包管理器安装
 python -m pip install -r requirements-optional.txt || true
 ```
 

@@ -1,4 +1,4 @@
 # SDR & 信号/算法（可选）
-gnuradio>=3.10        # 大包，常需系统依赖；不强制
-dsatools>=1.3         # 时间序列分解/参数估计
+# gnuradio 需通过系统包管理器安装，例如：apt install gnuradio
+dsatools>=0.1.95      # 时间序列分解/参数估计
 cusignal>=22.12       # 需 CUDA；如无 GPU 可跳过

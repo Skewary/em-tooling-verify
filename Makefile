@@ -4,6 +4,7 @@ install:
 	python -m pip install -r requirements.txt
 
 optional:
+	apt-get update && apt-get install -y gnuradio || true
 	python -m pip install -r requirements-optional.txt || true
 
 verify:
